@@ -1,0 +1,8 @@
+{
+  "name": "Remix Apex Circuit",
+  "description": "A 3D Grand Prix racing game featuring sculpted circuits, drift-charging nitro boost, competitive AI opponents, and synthesized engine audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
